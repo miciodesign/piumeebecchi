@@ -65,6 +65,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 
 ## Bacheca: Dove vedere gli uccelli in Italia
 
+### birdwatching-piemonte-bambini
+- **Immagine**: pin/birdwatching-piemonte-bambini.png
+- **Titolo**: Birdwatching con i bambini in Piemonte: Crava-Morozzo, Racconigi, Gran Paradiso, Lago di Candia e Pa
+- **Descrizione**: I cinque posti del Piemonte dove i bambini vedono uccelli veri senza fatica: aironi e anatre a Crava-Morozzo, cicogne sui nidi a Racconigi, aquile e gipeti nel Gran Paradiso, picchi e canneti a Candia, stagni e boschi nel Ticino. Stagioni, costi, passeggino. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/dove-vederli/birdwatching-piemonte-bambini/
+
 ### dove-vedere-uccelli-italia-bambini
 - **Immagine**: pin/dove-vedere-uccelli-italia-bambini.png
 - **Titolo**: Dove vedere gli uccelli in Italia con i bambini: oasi, parchi e fenicotteri a portata di passeggino
@@ -161,11 +167,23 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Scheda sul pettirosso (Erithacus rubecula) per bambini di 3ª, 4ª e 5ª: com'è fatto, dove vive, cosa mangia, il nido, il canto d'inverno, la mangiatoia, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/pettirosso/
 
+### picchio
+- **Immagine**: pin/picchio.png
+- **Titolo**: Il picchio rosso maggiore: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul picchio rosso maggiore (Dendrocopos major) per la scuola primaria: perché tamburella sugli alberi senza farsi male, la lingua lunghissima, com'è fatto, dove vive, cosa mangia, il nido scavato nel tronco, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/picchio/
+
 ### pinguino
 - **Immagine**: pin/pinguino.png
 - **Titolo**: Il pinguino imperatore: ricerca per la scuola primaria
 - **Descrizione**: Scheda sul pinguino imperatore (Aptenodytes forsteri) per bambini di 3ª, 4ª e 5ª: com'è fatto, dove vive, cosa mangia, l'uovo sulle zampe del papà, curiosità e domande. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/pinguino/
+
+### rondone
+- **Immagine**: pin/rondone.png
+- **Titolo**: Il rondone: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul rondone (Apus apus) per la scuola primaria: l'uccello che mangia, beve e dorme in volo, non si posa mai a terra, com'è fatto, il nido sotto i tetti, la differenza con la rondine, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/rondone/
 
 ### airone-cenerino
 - **Immagine**: pin/airone-cenerino.png

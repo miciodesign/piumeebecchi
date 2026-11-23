@@ -43,9 +43,9 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-11-16 · S · ricerche-scuola · `gheppio` · Il gheppio: ricerca per la scuola primaria (Falco tinnunculus; lo "spirito santo"; caccia in città; nido su edifici)
 
 ### Settimana 5
-- [ ] S · ricerche-scuola · `rondone` · Il rondone: ricerca per la scuola primaria (Apus apus; dorme in volo; non si posa mai a terra; differenza con rondine)
-- [ ] S · ricerche-scuola · `picchio` · Il picchio rosso maggiore: ricerca per la scuola primaria (Dendrocopos major; tamburella; lingua lunghissima; perché non si fa male)
-- [ ] G · dove-vederli · `birdwatching-piemonte-bambini` · Birdwatching con i bambini in Piemonte: Crava-Morozzo, Racconigi, Gran Paradiso, Lago di Candia, Parco del Ticino
+- [x] 2026-11-23 · S · ricerche-scuola · `rondone` · Il rondone: ricerca per la scuola primaria (Apus apus; dorme in volo; non si posa mai a terra; differenza con rondine)
+- [x] 2026-11-23 · S · ricerche-scuola · `picchio` · Il picchio rosso maggiore: ricerca per la scuola primaria (Dendrocopos major; tamburella; lingua lunghissima; perché non si fa male)
+- [x] 2026-11-23 · G · dove-vederli · `birdwatching-piemonte-bambini` · Birdwatching con i bambini in Piemonte: Crava-Morozzo, Racconigi, Gran Paradiso, Lago di Candia, Parco del Ticino
 
 ### Settimana 6
 - [ ] S · ricerche-scuola · `struzzo` · Lo struzzo: ricerca per la scuola primaria (Struthio camelus; l'uccello più grande; corre a 70 km/h; non mette la testa sotto la sabbia)

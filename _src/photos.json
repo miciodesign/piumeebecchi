@@ -103,5 +103,15 @@
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Common_kestrel_hovering.jpg/960px-Common_kestrel_hovering.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Common_kestrel_hovering.jpg",
   "caption": "Un gheppio fermo a mezz'aria mentre fa lo \"Spirito Santo\", con la coda aperta a ventaglio"
+ },
+ "rondone": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Common_Swift_2025_07_18_02.jpg/960px-Common_Swift_2025_07_18_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02.jpg",
+  "caption": "Un rondone in volo: tutto scuro, con le ali lunghe a falce e la piccola macchia chiara sulla gola"
+ },
+ "picchio": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Great_spotted_woodpecker_%2850352090106%29.jpg/960px-Great_spotted_woodpecker_%2850352090106%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_spotted_woodpecker_%2850352090106%29.jpg",
+  "caption": "Un picchio rosso maggiore maschio su un ramo: bianco e nero, con la nuca e il sottocoda rossi"
  }
 }
