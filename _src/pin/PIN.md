@@ -113,6 +113,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Scheda sul colibrì (famiglia Trochilidae) per la scuola primaria: l'uccello più piccolo del mondo, come fa a volare all'indietro, cosa mangia, il nido grande come una noce, il viaggio, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/colibri/
 
+### cuculo
+- **Immagine**: pin/cuculo.png
+- **Titolo**: Il cuculo: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul cuculo (Cuculus canorus) per la scuola primaria: il canto "cu-cù" che annuncia la primavera, perché depone le uova nei nidi degli altri, il viaggio fino in Africa, com'è fatto, cosa mangia, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/cuculo/
+
 ### fenicottero
 - **Immagine**: pin/fenicottero.png
 - **Titolo**: Il fenicottero rosa: ricerca per la scuola primaria
@@ -157,8 +163,8 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 
 ### passero
 - **Immagine**: pin/passero.png
-- **Titolo**: Il passero: ricerca per la scuola primaria
-- **Descrizione**: Scheda sul passero (passera d'Italia, Passer italiae) per bambini di 3ª, 4ª e 5ª: com'è fatto, dove vive, cosa mangia, il nido, perché sta diminuendo, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Titolo**: Il passero (passera d'Italia): scheda e ricerca per la scuola primaria
+- **Descrizione**: Passero: com'è fatto, dove vive, cosa mangia, come fa il nido e perché sta diminuendo. Scheda con glossario e domande, pronta per la ricerca di scuola. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/passero/
 
 ### pettirosso
@@ -233,8 +239,20 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Scheda sulla rondine (Hirundo rustica) per bambini di 3ª, 4ª e 5ª: com'è fatta, cosa mangia, il nido, il grande viaggio verso l'Africa, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/rondine/
 
+### struzzo
+- **Immagine**: pin/struzzo.png
+- **Titolo**: Lo struzzo: ricerca per la scuola primaria
+- **Descrizione**: Scheda sullo struzzo (Struthio camelus) per la scuola primaria: l'uccello più grande del mondo, perché non vola ma corre a 70 km/h, l'uovo gigante, il nido in comune, la bugia della testa sotto la sabbia, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/struzzo/
+
 
 ## Bacheca: Uccelli in giardino e sul balcone
+
+### casetta-nido-uccelli-quale-scegliere
+- **Immagine**: pin/casetta-nido-uccelli-quale-scegliere.png
+- **Titolo**: Casetta-nido per uccelli: quale scegliere, dove metterla e quando
+- **Descrizione**: Le misure del foro per ogni specie (28, 32, 45 mm o semi-aperta), legno o cemento-legno, i modelli reali con prezzi indicativi, altezza ed esposizione giuste, il calendario per montarla e pulirla, gli errori che la lasciano vuota. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/giardino-balcone/casetta-nido-uccelli-quale-scegliere/
 
 ### cosa-dare-da-mangiare-uccelli-inverno
 - **Immagine**: pin/cosa-dare-da-mangiare-uccelli-inverno.png

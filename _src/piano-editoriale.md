@@ -48,9 +48,9 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-11-23 · G · dove-vederli · `birdwatching-piemonte-bambini` · Birdwatching con i bambini in Piemonte: Crava-Morozzo, Racconigi, Gran Paradiso, Lago di Candia, Parco del Ticino
 
 ### Settimana 6
-- [ ] S · ricerche-scuola · `struzzo` · Lo struzzo: ricerca per la scuola primaria (Struthio camelus; l'uccello più grande; corre a 70 km/h; non mette la testa sotto la sabbia)
-- [ ] S · ricerche-scuola · `cuculo` · Il cuculo: ricerca per la scuola primaria (Cuculus canorus; parassita di cova; canto; migratore)
-- [ ] G · giardino-balcone · `casetta-nido-uccelli-quale-scegliere` · Casetta-nido per uccelli: quale scegliere, dove metterla e quando (misure foro per specie, materiali, errori)
+- [x] 2026-11-30 · S · ricerche-scuola · `struzzo` · Lo struzzo: ricerca per la scuola primaria (Struthio camelus; l'uccello più grande; corre a 70 km/h; non mette la testa sotto la sabbia)
+- [x] 2026-11-30 · S · ricerche-scuola · `cuculo` · Il cuculo: ricerca per la scuola primaria (Cuculus canorus; parassita di cova; canto; migratore)
+- [x] 2026-11-30 · G · giardino-balcone · `casetta-nido-uccelli-quale-scegliere` · Casetta-nido per uccelli: quale scegliere, dove metterla e quando (misure foro per specie, materiali, errori)
 
 ### Settimana 7
 - [ ] S · ricerche-scuola · `barbagianni` · Il barbagianni: ricerca per la scuola primaria (Tyto alba; viso a cuore; volo silenzioso; udito)

@@ -113,5 +113,15 @@
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Great_spotted_woodpecker_%2850352090106%29.jpg/960px-Great_spotted_woodpecker_%2850352090106%29.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Great_spotted_woodpecker_%2850352090106%29.jpg",
   "caption": "Un picchio rosso maggiore maschio su un ramo: bianco e nero, con la nuca e il sottocoda rossi"
+ },
+ "struzzo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/North_African_ostrich_%28Struthio_camelus_camelus%29_male.jpg/960px-North_African_ostrich_%28Struthio_camelus_camelus%29_male.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:North_African_ostrich_%28Struthio_camelus_camelus%29_male.jpg",
+  "caption": "Uno struzzo maschio: corpo nero, collo lungo e nudo, zampe enormi"
+ },
+ "cuculo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Kuckuck_%28Cuculus_canorus%29_by_Tim_Peukert.jpg/960px-Kuckuck_%28Cuculus_canorus%29_by_Tim_Peukert.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuckuck_%28Cuculus_canorus%29_by_Tim_Peukert.jpg",
+  "caption": "Un cuculo posato su un ramo: dorso grigio e pancia a righe"
  }
 }
