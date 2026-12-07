@@ -53,9 +53,9 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-11-30 · G · giardino-balcone · `casetta-nido-uccelli-quale-scegliere` · Casetta-nido per uccelli: quale scegliere, dove metterla e quando (misure foro per specie, materiali, errori)
 
 ### Settimana 7
-- [ ] S · ricerche-scuola · `barbagianni` · Il barbagianni: ricerca per la scuola primaria (Tyto alba; viso a cuore; volo silenzioso; udito)
-- [ ] S · ricerche-scuola · `upupa` · L'upupa: ricerca per la scuola primaria (Upupa epops; cresta; becco lungo; "up-up-up"; migratrice)
-- [ ] G · libri-giochi · `atlanti-uccelli-bambini-ricerca-scuola` · I migliori atlanti e guide sugli uccelli per fare una ricerca di scuola (per classe, con cosa contiene ognuno)
+- [x] 2026-12-07 · S · ricerche-scuola · `barbagianni` · Il barbagianni: ricerca per la scuola primaria (Tyto alba; viso a cuore; volo silenzioso; udito)
+- [x] 2026-12-07 · S · ricerche-scuola · `upupa` · L'upupa: ricerca per la scuola primaria (Upupa epops; cresta; becco lungo; "up-up-up"; migratrice)
+- [x] 2026-12-07 · G · libri-giochi · `atlanti-uccelli-bambini-ricerca-scuola` · I migliori atlanti e guide sugli uccelli per fare una ricerca di scuola (per classe, con cosa contiene ognuno)
 
 ### Settimana 8
 - [ ] S · ricerche-scuola · `fringuello` · Il fringuello: ricerca per la scuola primaria (Fringilla coelebs; il canto più studiato; maschio colorato)

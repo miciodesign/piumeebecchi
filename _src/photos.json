@@ -123,5 +123,15 @@
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Kuckuck_%28Cuculus_canorus%29_by_Tim_Peukert.jpg/960px-Kuckuck_%28Cuculus_canorus%29_by_Tim_Peukert.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Kuckuck_%28Cuculus_canorus%29_by_Tim_Peukert.jpg",
   "caption": "Un cuculo posato su un ramo: dorso grigio e pancia a righe"
+ },
+ "barbagianni": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Flickr_-_Rainbirder_-_Barn_Owl_%28Tyto_alba%29.jpg/960px-Flickr_-_Rainbirder_-_Barn_Owl_%28Tyto_alba%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Barn_Owl_(Tyto_alba).jpg",
+  "caption": "Un barbagianni posato su un palo: il viso bianco a forma di cuore, il dorso color miele e la pancia chiara"
+ },
+ "upupa": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Common_hoopoe_-_Upupa_epops_03.jpg/960px-Common_hoopoe_-_Upupa_epops_03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Common_hoopoe_-_Upupa_epops_03.jpg",
+  "caption": "Un'upupa a terra con la cresta aperta a ventaglio: testa e petto arancioni, ali a strisce bianche e nere, becco lungo e curvo"
  }
 }

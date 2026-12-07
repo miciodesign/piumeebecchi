@@ -92,6 +92,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Libri sugli uccelli per bambini divisi per età (3-5, 6-8, 9-11) e per insegnanti, con tabella riassuntiva, giochi e kit, e consigli per usarli in una ricerca scolastica. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/libri-giochi/libri-uccelli-bambini/
 
+### atlanti-uccelli-bambini-ricerca-scuola
+- **Immagine**: pin/atlanti-uccelli-bambini-ricerca-scuola.png
+- **Titolo**: I migliori atlanti e guide sugli uccelli per fare una ricerca di scuola (per classe, con cosa contie
+- **Descrizione**: Quale atlante o guida sugli uccelli comprare per una ricerca della primaria, classe per classe: cosa c'è dentro ognuno (schede, mappe, dimensioni, specie europee), come usarlo senza copiare, tabella con prezzi indicativi e le fonti gratuite che valgono. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/libri-giochi/atlanti-uccelli-bambini-ricerca-scuola/
+
 ### schede-da-stampare-uccelli-gratis
 - **Immagine**: pin/schede-da-stampare-uccelli-gratis.png
 - **Titolo**: Schede da stampare gratis sugli uccelli: taccuino, bingo e scheda di ricerca
@@ -106,6 +112,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: Come fare una ricerca sugli uccelli per la scuola primaria: schema, fonti e consigli per genitori
 - **Descrizione**: Lo schema di una ricerca sugli uccelli per la primaria, le fonti affidabili, la lunghezza giusta per classe, il cartellone e gli errori da evitare. Con le schede pronte del sito. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/come-fare-ricerca-uccelli/
+
+### barbagianni
+- **Immagine**: pin/barbagianni.png
+- **Titolo**: Il barbagianni: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul barbagianni (Tyto alba) per la scuola primaria: il viso a forma di cuore, il volo silenzioso, l'udito che trova i topi al buio, dove vive, il nido nei fienili, le borre, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/barbagianni/
 
 ### colibri
 - **Immagine**: pin/colibri.png
@@ -202,6 +214,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: L'aquila reale: ricerca per la scuola primaria
 - **Descrizione**: Scheda sull'aquila reale (Aquila chrysaetos) per bambini di 3ª, 4ª e 5ª: com'è fatta, la vista acutissima, la caccia a marmotte e lepri, il nido sulle rocce, dove vive in Italia, curiosità e domande. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/aquila-reale/
+
+### upupa
+- **Immagine**: pin/upupa.png
+- **Titolo**: L'upupa: ricerca per la scuola primaria
+- **Descrizione**: Scheda sull'upupa (Upupa epops) per la scuola primaria: la cresta a ventaglio, il becco lungo e curvo, il canto "up-up-up", dove vive, cosa mangia, il nido nel buco dell'albero, il viaggio in Africa, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/upupa/
 
 ### cicogna
 - **Immagine**: pin/cicogna.png
