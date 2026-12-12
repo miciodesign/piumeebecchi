@@ -288,6 +288,16 @@ def build_home(arts):
   <h2 class="section-title">Ultimi articoli</h2>
   <div class="cards">{"".join(card(a) for a in latest)}</div>
 </section>
+<section class="wrap">
+  <div class="ricordo">
+    <img src="/assets/img/punch.jpg" alt="Punch, un piccolo macaco giapponese, abbraccia e bacia il suo orango di peluche sul pavimento dello zoo di Ichikawa" loading="lazy" width="900" height="760">
+    <div>
+      <h3>Ciao, Punch</h3>
+      <p>Punch (26 luglio 2025 – 11 dicembre 2026) era un piccolo macaco giapponese dello zoo di Ichikawa. Rifiutato dalla madre appena nato, è cresciuto abbracciato a un orango di peluche, e con quel peluche ha insegnato a mezzo mondo cosa vuol dire farsi forza. Non era un uccello, ma qui gli vogliamo bene lo stesso.</p>
+      <p class="muted">Foto: Daiei Onoguchi, <a href="https://commons.wikimedia.org/wiki/File:Punch_the_Monkey_Ichikawa_City_Zoo_2026_9.png" rel="noopener">Wikimedia Commons</a>, CC BY-SA 4.0.</p>
+    </div>
+  </div>
+</section>
 <section class="wrap how">
   <h2 class="section-title">Come scegliamo quello che consigliamo</h2>
   <div class="grid-3">

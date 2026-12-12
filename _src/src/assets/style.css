@@ -167,3 +167,10 @@ figure.hero.foto{padding:0;overflow:hidden;background:var(--carta);border:1px so
 figure.hero.foto img{max-height:460px;width:100%;object-fit:cover;border-radius:20px 20px 0 0}
 figure.hero.foto figcaption{font-size:.8rem;color:var(--muted);padding:8px 14px;text-align:left}
 .card-img img.photo{object-fit:cover;padding:0}
+/* ricordo */
+.ricordo{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;background:var(--verde-chiaro);border-radius:20px;padding:20px;margin:40px auto 0}
+.ricordo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.ricordo h3{margin:0 0 .3em;font-size:1.25rem}
+.ricordo p{margin:0 0 .5em;font-size:.97rem}
+.ricordo .muted{font-size:.8rem}
+@media(max-width:600px){.ricordo{grid-template-columns:1fr}.ricordo img{max-width:240px}}
