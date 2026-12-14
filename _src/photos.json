@@ -133,5 +133,15 @@
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Common_hoopoe_-_Upupa_epops_03.jpg/960px-Common_hoopoe_-_Upupa_epops_03.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Common_hoopoe_-_Upupa_epops_03.jpg",
   "caption": "Un'upupa a terra con la cresta aperta a ventaglio: testa e petto arancioni, ali a strisce bianche e nere, becco lungo e curvo"
+ },
+ "fringuello": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Male_Chaffinch_-_Fringilla_coelebs.jpg/960px-Male_Chaffinch_-_Fringilla_coelebs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Male_Chaffinch_-_Fringilla_coelebs.jpg",
+  "caption": "Un fringuello maschio posato su un ceppo: testa grigio-azzurra, petto rosa mattone e le due barre bianche sull'ala"
+ },
+ "cigno": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Mute_Swan_Cape_May_RWD.jpg/960px-Mute_Swan_Cape_May_RWD.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mute_Swan_Cape_May_RWD.jpg",
+  "caption": "Un cigno reale sull'acqua con le ali sollevate come vele: becco arancione con la punta e il bernoccolo neri"
  }
 }

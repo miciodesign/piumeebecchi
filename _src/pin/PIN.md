@@ -17,6 +17,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Guida pratica al binocolo per famiglie: 8x32, 8x42 o 10x42, peso, occhiali, fasce di prezzo con modelli reali e come usarlo con i bambini senza annoiarli. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/birdwatching-famiglie/binocolo-birdwatching-bambini-famiglie/
 
+### app-riconoscere-uccelli-canto
+- **Immagine**: pin/app-riconoscere-uccelli-canto.png
+- **Titolo**: Le app per riconoscere gli uccelli dal canto e dalla foto: Merlin, BirdNET e le altre, provate con i
+- **Descrizione**: Quali app gratuite riconoscono davvero gli uccelli dal canto e dalla foto, come impostarle in italiano, quando sbagliano e come usarle con i bambini senza trasformare l'uscita in un pomeriggio davanti allo schermo. Con tabella a confronto. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/birdwatching-famiglie/app-riconoscere-uccelli-canto/
+
 ### riconoscere-uccelli-giardino-guida-facile
 - **Immagine**: pin/riconoscere-uccelli-giardino-guida-facile.png
 - **Titolo**: Riconoscere gli uccelli del giardino: le 15 specie più comuni in Italia, in una pagina
@@ -119,6 +125,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Scheda sul barbagianni (Tyto alba) per la scuola primaria: il viso a forma di cuore, il volo silenzioso, l'udito che trova i topi al buio, dove vive, il nido nei fienili, le borre, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/barbagianni/
 
+### cigno
+- **Immagine**: pin/cigno.png
+- **Titolo**: Il cigno reale: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul cigno reale (Cygnus olor) per la scuola primaria: il collo a S e il becco arancione, laghi e fiumi, cosa mangia, la coppia per la vita, i piccoli grigi del "brutto anatroccolo", curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/cigno/
+
 ### colibri
 - **Immagine**: pin/colibri.png
 - **Titolo**: Il colibrì: ricerca per la scuola primaria
@@ -136,6 +148,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: Il fenicottero rosa: ricerca per la scuola primaria
 - **Descrizione**: Scheda sul fenicottero rosa (Phoenicopterus roseus) per la primaria: perché è rosa, come mangia a testa in giù, il nido di fango, dove vederlo in Italia tra Sardegna, Delta del Po e saline. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/fenicottero/
+
+### fringuello
+- **Immagine**: pin/fringuello.png
+- **Titolo**: Il fringuello: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul fringuello (Fringilla coelebs) per la scuola primaria: il maschio colorato e la femmina marrone, le due barre bianche sull'ala, il canto che i piccoli imparano dai grandi, cosa mangia, il nido, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/fringuello/
 
 ### gabbiano
 - **Immagine**: pin/gabbiano.png

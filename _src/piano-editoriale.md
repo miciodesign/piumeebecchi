@@ -58,9 +58,9 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-12-07 · G · libri-giochi · `atlanti-uccelli-bambini-ricerca-scuola` · I migliori atlanti e guide sugli uccelli per fare una ricerca di scuola (per classe, con cosa contiene ognuno)
 
 ### Settimana 8
-- [ ] S · ricerche-scuola · `fringuello` · Il fringuello: ricerca per la scuola primaria (Fringilla coelebs; il canto più studiato; maschio colorato)
-- [ ] S · ricerche-scuola · `cigno` · Il cigno reale: ricerca per la scuola primaria (Cygnus olor; laghi e fiumi; coppia per la vita; il "brutto anatroccolo")
-- [ ] G · birdwatching-famiglie · `app-riconoscere-uccelli-canto` · Le app per riconoscere gli uccelli dal canto e dalla foto: Merlin, BirdNET e le altre, provate con i bambini
+- [x] 2026-12-14 · S · ricerche-scuola · `fringuello` · Il fringuello: ricerca per la scuola primaria (Fringilla coelebs; il canto più studiato; maschio colorato)
+- [x] 2026-12-14 · S · ricerche-scuola · `cigno` · Il cigno reale: ricerca per la scuola primaria (Cygnus olor; laghi e fiumi; coppia per la vita; il "brutto anatroccolo")
+- [x] 2026-12-14 · G · birdwatching-famiglie · `app-riconoscere-uccelli-canto` · Le app per riconoscere gli uccelli dal canto e dalla foto: Merlin, BirdNET e le altre, provate con i bambini
 
 ### Settimana 9
 - [ ] S · ricerche-scuola · `pulcinella-di-mare` · La pulcinella di mare: ricerca per la scuola primaria (Fratercula arctica; becco colorato; Nord Atlantico; nidi in tana)
