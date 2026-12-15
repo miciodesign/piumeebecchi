@@ -259,6 +259,9 @@ def build_category(c, arts):
         page += '<section class="wrap"><p class="lead">Stiamo scrivendo le prime guide di questa sezione. Torna tra qualche giorno.</p></section>'
     write(url, page + footer())
 
+FEATURED_SLUG = "uccelli-banconote-euro"  # articolo in evidenza in home; cambiare o svuotare
+
+
 def build_home(arts):
     pillars = []
     for c in CATEGORIES:
@@ -267,6 +270,8 @@ def build_home(arts):
         pillars.append(f'<a class="start" href="{href}"><img src="/assets/img/{c["img"]}" alt=""><span><strong>{c["name"]}</strong><small>{c["short"]}</small><em>Leggi la guida completa →</em></span></a>')
     ricerche = [a for a in arts if a.get("type") == "ricerca"][:4]
     latest = [a for a in arts if a.get("type") != "ricerca"][:6]
+    fa = next((x for x in arts if x["slug"] == FEATURED_SLUG), None)
+    featured_html = (f'<section class="wrap"><h2 class="section-title">Novità</h2><div class="cards">{card(fa, big=True)}</div></section>\n' if fa else "")
     page = head(SITE["name"], SITE["description"], "/") + f"""
 <section class="hero wrap">
   <p class="eyebrow">Per bambini curiosi, genitori e insegnanti</p>
@@ -274,7 +279,7 @@ def build_home(arts):
   <p class="lead">Schede pronte per le ricerche di scuola, guide per far venire gli uccelli sul balcone, il primo binocolo, i libri giusti e i posti dove vederli dal vivo. Niente nozioni da ornitologo, solo cose chiare e verificate.</p>
   <p class="chips">{"".join(f'<a href="/{c["slug"]}/">{c["name"]}</a>' for c in CATEGORIES)}</p>
 </section>
-<section class="wrap">
+{featured_html}<section class="wrap">
   <h2 class="section-title">Da dove cominciare</h2>
   <p class="section-sub">Sei sezioni, sei guide complete. Ogni guida è il punto di partenza della sua categoria.</p>
   <div class="starts">{"".join(pillars)}</div>
