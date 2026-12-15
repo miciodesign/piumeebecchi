@@ -17,6 +17,12 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-10-26 · G · uccelli-in-casa · `cocorita-cosa-serve-prima-settimana` · Arriva una cocorita: cosa serve davvero la prima settimana (lista della spesa, ambientamento, errori da evitare)
 - [x] 2026-10-26 · S · ricerche-scuola · `pappagallo` · Il pappagallo: ricerca per la scuola primaria (gli Psittaciformi in generale; perché "parla"; ara, cacatua, cocorita; foreste tropicali; in pericolo per il commercio)
 
+- [ ] S · ricerche-scuola · `gruccione` · Il gruccione: ricerca per la scuola primaria (Merops apiaster; sulla banconota da 20 euro; colonie, gallerie nella sabbia, migrazione; linkare uccelli-banconote-euro)
+- [ ] S · ricerche-scuola · `picchio-muraiolo` · Il picchio muraiolo: ricerca per la scuola primaria (Tichodroma muraria; sulla banconota da 5 euro; pareti rocciose; linkare uccelli-banconote-euro)
+- [ ] S · ricerche-scuola · `avocetta` · L'avocetta: ricerca per la scuola primaria (Recurvirostra avosetta; banconota da 100 euro; zone umide e saline; linkare uccelli-banconote-euro)
+- [ ] S · ricerche-scuola · `sula-bassana` · La sula bassana: ricerca per la scuola primaria (Morus bassanus; banconota da 200 euro; uccello marino; linkare uccelli-banconote-euro)
+- [x] 2026-12-15 · S · ricerche-scuola · `uccelli-banconote-euro` · Gli uccelli sulle nuove banconote euro (news del 14 dic 2026)
+
 ### Settimana 1
 - [x] 2026-10-19 · S · ricerche-scuola · `cinciallegra` · La cinciallegra: ricerca per la scuola primaria (Parus major; prima ospite delle mangiatoie; casetta-nido con foro 32 mm)
 - [x] 2026-10-19 · S · ricerche-scuola · `civetta` · La civetta: ricerca per la scuola primaria (Athene noctua; differenza con gufo e barbagianni; simbolo di Atena)
