@@ -119,6 +119,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Lo schema di una ricerca sugli uccelli per la primaria, le fonti affidabili, la lunghezza giusta per classe, il cartellone e gli errori da evitare. Con le schede pronte del sito. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/come-fare-ricerca-uccelli/
 
+### uccelli-banconote-euro
+- **Immagine**: pin/uccelli-banconote-euro.png
+- **Titolo**: Gli uccelli sulle nuove banconote euro: quali sono e dove vivono
+- **Descrizione**: La BCE ha scelto il tema «Fiumi e uccelli» per le nuove banconote in euro. Quali uccelli compaiono su ogni taglio, come sono fatti e dove si possono vedere: una scheda per la scuola primaria. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/uccelli-banconote-euro/
+
 ### barbagianni
 - **Immagine**: pin/barbagianni.png
 - **Titolo**: Il barbagianni: ricerca per la scuola primaria
