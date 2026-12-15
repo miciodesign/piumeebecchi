@@ -44,11 +44,35 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Quale uccello domestico scegliere per la tua famiglia? Confronto tra canarino, cocorita, diamante mandarino e inseparabile: carattere, rumore, costi, gabbia giusta e cibo. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/uccelli-in-casa/canarino-cocorita-pappagallino-guida/
 
+### cibo-cocorite-canarini-cosa-dare
+- **Immagine**: pin/cibo-cocorite-canarini-cosa-dare.png
+- **Titolo**: Cibo per cocorite e canarini: miscele, verdura, frutta e cosa non dare mai
+- **Descrizione**: Cosa mangiano cocorite e canarini: come scegliere la miscela di semi, perché servono anche estrusi e verdura fresca, quantità indicative al giorno, cosa evitare e come cambiare cibo senza problemi. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/uccelli-in-casa/cibo-cocorite-canarini-cosa-dare/
+
+### addomesticare-una-cocorita
+- **Immagine**: pin/addomesticare-una-cocorita.png
+- **Titolo**: Come addomesticare una cocorita: passo dopo passo (mano, spiga di panico, tempi)
+- **Descrizione**: Come far fidare una cocorita: cosa fare nei primi giorni, come arrivare alla mano passo dopo passo, il ruolo della spiga di panico, i tempi realistici e gli errori che rovinano la fiducia. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/uccelli-in-casa/addomesticare-una-cocorita/
+
 ### gabbia-per-cocorite-canarini-come-scegliere
 - **Immagine**: pin/gabbia-per-cocorite-canarini-come-scegliere.png
 - **Titolo**: Gabbia per cocorite e canarini: misure, forma, accessori, dove metterla
 - **Descrizione**: Come scegliere la gabbia giusta per cocorite, canarini e piccoli esotici: misure minime per specie, perché larga e non alta, distanza tra le sbarre, materiali, fondo e porte, i modelli reali con prezzi indicativi, gli accessori che servono e dove sistemarla in casa. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/uccelli-in-casa/gabbia-per-cocorite-canarini-come-scegliere/
+
+### inseparabili-guida-cura-e-carattere
+- **Immagine**: pin/inseparabili-guida-cura-e-carattere.png
+- **Titolo**: Gli inseparabili (Agapornis): carattere, coppia o singolo, gabbia e costi
+- **Descrizione**: Come vive un inseparabile in casa: carattere vivace e a volte aggressivo, meglio in coppia o da solo, gabbia giusta, cosa mangia, rumore e costi. Guida prima dell'acquisto. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/uccelli-in-casa/inseparabili-guida-cura-e-carattere/
+
+### canarino-cura-e-carattere
+- **Immagine**: pin/canarino-cura-e-carattere.png
+- **Titolo**: Il canarino in casa: carattere, canto, gabbia e costi (guida prima di sceglierlo)
+- **Descrizione**: Come vive un canarino in casa: chi canta davvero (il maschio), quanto spazio serve, cosa mangia, quanto costa e quanto tempo richiede. Perché è adatto a chi non ha molto tempo per un uccello da addomesticare. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/uccelli-in-casa/canarino-cura-e-carattere/
 
 ### diamante-mandarino-guida
 - **Immagine**: pin/diamante-mandarino-guida.png
