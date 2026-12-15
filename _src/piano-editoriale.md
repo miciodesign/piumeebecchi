@@ -23,6 +23,11 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [ ] S · ricerche-scuola · `sula-bassana` · La sula bassana: ricerca per la scuola primaria (Morus bassanus; banconota da 200 euro; uccello marino; linkare uccelli-banconote-euro)
 - [x] 2026-12-15 · S · ricerche-scuola · `uccelli-banconote-euro` · Gli uccelli sulle nuove banconote euro (news del 14 dic 2026)
 
+- [ ] G · uccelli-in-casa · `inseparabili-guida-cura-e-carattere` · Gli inseparabili (Agapornis): carattere, coppia o singolo, gabbia, cibo, costi; specie allevata; niente consigli veterinari; linkare pilastro canarino-cocorita-pappagallino-guida
+- [ ] G · uccelli-in-casa · `addomesticare-una-cocorita` · Come addomesticare una cocorita passo dopo passo (primi giorni, mano, spiga di panico, tempi); linkare cocorita-cosa-serve-prima-settimana
+- [ ] G · uccelli-in-casa · `cibo-cocorite-canarini-cosa-dare` · Cibo per cocorite e canarini: miscele di semi, estrusi, verdura e frutta, cosa evitare, quantità; prezzi indicativi, link di ricerca Amazon
+- [ ] G · uccelli-in-casa · `canarino-cura-e-carattere` · Il canarino in casa: carattere, canto, gabbia, cibo, costi (spiegare che il canto è del maschio); linkare canarino-canto-perche-non-canta
+
 ### Settimana 1
 - [x] 2026-10-19 · S · ricerche-scuola · `cinciallegra` · La cinciallegra: ricerca per la scuola primaria (Parus major; prima ospite delle mangiatoie; casetta-nido con foro 32 mm)
 - [x] 2026-10-19 · S · ricerche-scuola · `civetta` · La civetta: ricerca per la scuola primaria (Athene noctua; differenza con gufo e barbagianni; simbolo di Atena)
