@@ -168,5 +168,20 @@
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Domestic_Canary_-_Serinus_canaria.jpg/960px-Domestic_Canary_-_Serinus_canaria.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Domestic_Canary_-_Serinus_canaria.jpg",
   "caption": "Un canarino domestico"
+ },
+ "gruccione": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Bienenfresser_Merops_apiaster-0972.jpg/960px-Bienenfresser_Merops_apiaster-0972.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bienenfresser_Merops_apiaster-0972.jpg",
+  "caption": "Un gruccione su un ramo con un insetto nel becco"
+ },
+ "picchio-muraiolo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Wallcreeper_%28Tichodroma_muraria%29_%2851181111456%29.jpg/960px-Wallcreeper_%28Tichodroma_muraria%29_%2851181111456%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wallcreeper_%28Tichodroma_muraria%29_%2851181111456%29.jpg",
+  "caption": "Un picchio muraiolo con le ali rosse aperte"
+ },
+ "avocetta": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Saebelschnaebler_%28Recurvirostra_avosetta%29.jpg/960px-Saebelschnaebler_%28Recurvirostra_avosetta%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saebelschnaebler_%28Recurvirostra_avosetta%29.jpg",
+  "caption": "Un'avocetta che setaccia l'acqua bassa con il becco"
  }
 }

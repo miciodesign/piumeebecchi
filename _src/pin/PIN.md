@@ -197,6 +197,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Scheda sul gheppio (Falco tinnunculus) per la scuola primaria: il piccolo falco che resta fermo in aria a "fare lo Spirito Santo", com'è fatto, dove vive anche in città, cosa mangia, il nido sui palazzi, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/gheppio/
 
+### gruccione
+- **Immagine**: pin/gruccione.png
+- **Titolo**: Il gruccione: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul gruccione (Merops apiaster) per bambini di 3ª, 4ª e 5ª: i colori, le colonie, le gallerie scavate nella sabbia, il viaggio in Africa, la banconota da 20 euro, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/gruccione/
+
 ### gufo
 - **Immagine**: pin/gufo.png
 - **Titolo**: Il gufo comune: scheda e ricerca per la scuola primaria (Asio otus)
@@ -233,6 +239,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Scheda sul pettirosso (Erithacus rubecula) per bambini di 3ª, 4ª e 5ª: com'è fatto, dove vive, cosa mangia, il nido, il canto d'inverno, la mangiatoia, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/pettirosso/
 
+### picchio-muraiolo
+- **Immagine**: pin/picchio-muraiolo.png
+- **Titolo**: Il picchio muraiolo: ricerca per la scuola primaria
+- **Descrizione**: Scheda sul picchio muraiolo (Tichodroma muraria) per bambini di 3ª, 4ª e 5ª: le ali rosse a farfalla, la vita sulle pareti di roccia, il nido nelle fessure, la banconota da 5 euro, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/picchio-muraiolo/
+
 ### picchio
 - **Immagine**: pin/picchio.png
 - **Titolo**: Il picchio rosso maggiore: ricerca per la scuola primaria
@@ -262,6 +274,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: L'aquila reale: ricerca per la scuola primaria
 - **Descrizione**: Scheda sull'aquila reale (Aquila chrysaetos) per bambini di 3ª, 4ª e 5ª: com'è fatta, la vista acutissima, la caccia a marmotte e lepri, il nido sulle rocce, dove vive in Italia, curiosità e domande. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/aquila-reale/
+
+### avocetta
+- **Immagine**: pin/avocetta.png
+- **Titolo**: L'avocetta: ricerca per la scuola primaria
+- **Descrizione**: Scheda sull'avocetta (Recurvirostra avosetta) per bambini di 3ª, 4ª e 5ª: il becco curvo all'insù, le zampe azzurre, le saline e le lagune, il nido sulle isolette, la banconota da 100 euro, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/avocetta/
 
 ### upupa
 - **Immagine**: pin/upupa.png
