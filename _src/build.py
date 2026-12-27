@@ -3,7 +3,7 @@
 Uso: python3 build.py  -> genera la cartella dist/
 I contenuti stanno in content/<categoria>/<slug>.html con intestazione JSON tra --- ---.
 """
-import json, re, shutil, html, datetime, hashlib
+import unicodedata, json, re, shutil, html, datetime, hashlib
 from pathlib import Path
 CSS_V = hashlib.md5((Path(__file__).parent/"src/assets/style.css").read_bytes()).hexdigest()[:8]
 
@@ -48,7 +48,9 @@ def slugify(s):
 
 # ---------- template ----------
 def nav():
-    return "".join(f'<a href="/{c["slug"]}/">{c["name"]}</a>' for c in CATEGORIES)
+    links = "".join(f'<a href="/{c["slug"]}/">{c["name"]}</a>' for c in CATEGORIES)
+    form = '<form class="search" action="/cerca/" method="get" role="search"><input type="search" name="q" placeholder="Cerca…" aria-label="Cerca nel sito" autocomplete="off"><button type="submit" aria-label="Cerca">&#128269;</button></form>'
+    return links + form
 
 def head(title, desc, url, og_type="website", image="og-default.png"):
     full = f"{title} · {SITE['name']}" if title != SITE['name'] else f"{SITE['name']} · {SITE['tagline']}"
@@ -432,6 +434,50 @@ def build_static(arts):
     for url, (title, desc, body) in pages.items():
         write(url, head(title, desc, url) + f'<article class="article wrap-narrow"><p class="crumbs"><a href="/">Home</a> › {title}</p>{body}</article>' + footer())
 
+def norm(s):
+    s = unicodedata.normalize("NFD", html.unescape(s))
+    return "".join(ch for ch in s if unicodedata.category(ch) != "Mn").lower()
+
+def build_search(arts):
+    items = []
+    for a in arts:
+        txt = re.sub(r"<[^>]+>", " ", a["body"]); txt = re.sub(r"\s+", " ", html.unescape(txt)).strip()
+        heads = " ".join(re.findall(r"<h[23][^>]*>(.*?)</h[23]>", a["body"], re.S)); heads = re.sub(r"<[^>]+>", "", heads)
+        items.append({"t": a["title"], "d": a.get("description", ""), "u": a["url"], "c": CAT[a["category"]]["name"],
+                      "k": norm(a["title"]), "e": norm(a.get("description", "")), "b": norm(heads + " " + txt[:1500])})
+    (DIST/"assets"/"search.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    body = """<article class="article wrap-narrow"><p class="crumbs"><a href="/">Home</a> › Cerca</p>
+<h1>Cerca nel sito</h1>
+<form class="search search-big" action="/cerca/" method="get" role="search"><input id="q" type="search" name="q" placeholder="Es. pettirosso, canarino, cosa mangia…" aria-label="Cerca nel sito" autocomplete="off" autofocus><button type="submit">Cerca</button></form>
+<p id="stato" class="muted"></p>
+<div id="risultati" class="cards"></div>
+<noscript><p>Per usare la ricerca serve JavaScript. Puoi comunque scegliere una sezione dal menu.</p></noscript>
+<script>
+(function(){
+function n(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+var q=document.getElementById('q'),st=document.getElementById('stato'),out=document.getElementById('risultati'),idx=null;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function run(){
+  var t=n(q.value).split(/\\s+/).filter(function(x){return x.length>1;});
+  out.innerHTML='';
+  if(!t.length){st.textContent='Scrivi una o più parole, per esempio "gufo" o "gabbia cocorite".';return;}
+  var r=[];
+  idx.forEach(function(a){var s=0,ok=true;
+    t.forEach(function(w){var p=0;if(a.k.indexOf(w)>-1)p+=10;if(a.e.indexOf(w)>-1)p+=4;if(a.b.indexOf(w)>-1)p+=1;if(!p)ok=false;s+=p;});
+    if(ok)r.push([s,a]);});
+  r.sort(function(x,y){return y[0]-x[0];});
+  st.textContent=r.length?(r.length+(r.length===1?' risultato':' risultati')):'Nessun risultato. Prova con una parola sola o scegli una sezione dal menu.';
+  out.innerHTML=r.slice(0,30).map(function(x){var a=x[1];return '<article class="card"><div class="card-body"><p class="meta">'+esc(a.c)+'</p><h3><a href="'+a.u+'">'+esc(a.t)+'</a></h3><p>'+esc(a.d)+'</p></div></article>';}).join('');
+}
+fetch('/assets/search.json').then(function(r){return r.json();}).then(function(d){idx=d;
+  var m=location.search.match(/[?&]q=([^&]*)/);if(m){q.value=decodeURIComponent(m[1].replace(/\\+/g,' '));}
+  run();q.addEventListener('input',run);
+}).catch(function(){st.textContent='La ricerca non è disponibile in questo momento.';});
+})();
+</script></article>"""
+    page = head("Cerca nel sito", "Cerca tra le schede e le guide di Piume e Becchi.", "/cerca/").replace("<head>", '<head>\n<meta name="robots" content="noindex,follow">', 1)
+    write("/cerca/", page + body + footer())
+
 def build_sitemap(arts):
     urls = ["/"] + [f"/{c['slug']}/" for c in CATEGORIES] + [a["url"] for a in arts] + ["/aiuto-uccello-ferito/","/chi-siamo/","/contatti/","/affiliazione/","/privacy/"]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -448,6 +494,7 @@ def main():
     for c in CATEGORIES: build_category(c, arts)
     build_home(arts)
     build_static(arts)
+    build_search(arts)
     build_sitemap(arts)
     shutil.copy(SRC/"htaccess.txt", DIST/".htaccess")
     for extra in SRC.glob("root/*"):
