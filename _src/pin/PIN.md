@@ -29,6 +29,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Le 15 specie che vedi davvero in giardino, sul balcone e al parco, con una tabella colore, taglia, dove e quando; i tre confronti che ingannano tutti e come cominciare con i bambini senza stancarli. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/birdwatching-famiglie/riconoscere-uccelli-giardino-guida-facile/
 
+### solstizio-inverno-uccelli-luce-che-torna
+- **Immagine**: pin/solstizio-inverno-uccelli-luce-che-torna.png
+- **Titolo**: Solstizio d'inverno e uccelli: la luce torna e loro se ne accorgono
+- **Descrizione**: Il 21 dicembre è il giorno più corto dell'anno. Cosa succede agli uccelli quando la luce ricomincia a crescere, chi canta già in inverno e cosa osservare in giardino o dal balcone con i bambini. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/birdwatching-famiglie/solstizio-inverno-uccelli-luce-che-torna/
+
 
 ## Bacheca: Canarini e cocorite
 
@@ -146,7 +152,7 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 ### uccelli-banconote-euro
 - **Immagine**: pin/uccelli-banconote-euro.png
 - **Titolo**: Gli uccelli sulle nuove banconote euro: quali sono e dove vivono
-- **Descrizione**: La BCE ha scelto il tema «Fiumi e uccelli» per le nuove banconote in euro. Quali uccelli compaiono su ogni taglio, come sono fatti e dove si possono vedere: una scheda per la scuola primaria. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Descrizione**: Quali uccelli ci sono sulle nuove banconote euro da 5, 10, 20, 50, 100 e 200: picchio muraiolo, martin pescatore, gruccioni, cicogna, avocetta e sula bassana, con foto e schede. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/uccelli-banconote-euro/
 
 ### barbagianni
@@ -322,6 +328,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: La rondine: ricerca per la scuola primaria
 - **Descrizione**: Scheda sulla rondine (Hirundo rustica) per bambini di 3ª, 4ª e 5ª: com'è fatta, cosa mangia, il nido, il grande viaggio verso l'Africa, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/rondine/
+
+### sula-bassana
+- **Immagine**: pin/sula-bassana.png
+- **Titolo**: La sula bassana: ricerca per la scuola primaria
+- **Descrizione**: Scheda sulla sula bassana (Morus bassanus) per bambini di 3ª, 4ª e 5ª: il tuffo da grande altezza, la testa gialla, le colonie sulle scogliere, il pulcino, la banconota da 200 euro, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/sula-bassana/
 
 ### struzzo
 - **Immagine**: pin/struzzo.png

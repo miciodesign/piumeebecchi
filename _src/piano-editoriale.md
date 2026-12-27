@@ -20,7 +20,7 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-12-21 · S · ricerche-scuola · `gruccione` · Il gruccione: ricerca per la scuola primaria (Merops apiaster; sulla banconota da 20 euro; colonie, gallerie nella sabbia, migrazione; linkare uccelli-banconote-euro)
 - [x] 2026-12-21 · S · ricerche-scuola · `picchio-muraiolo` · Il picchio muraiolo: ricerca per la scuola primaria (Tichodroma muraria; sulla banconota da 5 euro; pareti rocciose; linkare uccelli-banconote-euro)
 - [x] 2026-12-21 · S · ricerche-scuola · `avocetta` · L'avocetta: ricerca per la scuola primaria (Recurvirostra avosetta; banconota da 100 euro; zone umide e saline; linkare uccelli-banconote-euro)
-- [ ] S · ricerche-scuola · `sula-bassana` · La sula bassana: ricerca per la scuola primaria (Morus bassanus; banconota da 200 euro; uccello marino; linkare uccelli-banconote-euro)
+- [x] S · ricerche-scuola · `sula-bassana` · La sula bassana: ricerca per la scuola primaria (Morus bassanus; banconota da 200 euro; uccello marino; linkare uccelli-banconote-euro)
 - [x] 2026-12-15 · S · ricerche-scuola · `uccelli-banconote-euro` · Gli uccelli sulle nuove banconote euro (news del 14 dic 2026)
 
 - [x] 2026-12-15 G · uccelli-in-casa · `inseparabili-guida-cura-e-carattere` · Gli inseparabili (Agapornis): carattere, coppia o singolo, gabbia, cibo, costi; specie allevata; niente consigli veterinari; linkare pilastro canarino-cocorita-pappagallino-guida
