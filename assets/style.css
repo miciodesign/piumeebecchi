@@ -176,3 +176,12 @@ figure.hero.foto figcaption{font-size:.8rem;color:var(--muted);padding:8px 14px;
 @media(max-width:600px){.ricordo{grid-template-columns:1fr}.ricordo img{max-width:240px}}
 
 .fig{margin:.6rem 0 1rem}.fig img{display:block;width:100%;max-width:640px;height:auto;border-radius:12px}.fig figcaption{font-size:.85rem;opacity:.75;margin-top:.3rem}
+
+.sos{display:flex;align-items:center;gap:16px;background:#fdecea;border:2px solid #d9453b;border-radius:14px;padding:14px 20px;color:#7a1d16;text-decoration:none}
+.sos b{background:#d9453b;color:#fff;border-radius:10px;padding:8px 14px;font-size:1.15rem;letter-spacing:.04em}
+.sos span{flex:1;display:flex;flex-direction:column;gap:2px}
+.sos strong{font-size:1.05rem}
+.sos small{color:#8a3a33;font-size:.92rem}
+.sos em{font-style:normal;font-weight:700;white-space:nowrap}
+.sos:hover{background:#fbdcd8}
+@media(max-width:600px){.sos{flex-wrap:wrap;gap:10px}.sos em{width:100%}}

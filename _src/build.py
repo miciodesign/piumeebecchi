@@ -279,7 +279,8 @@ def build_home(arts):
   <p class="lead">Schede pronte per le ricerche di scuola, guide per far venire gli uccelli sul balcone, il primo binocolo, i libri giusti e i posti dove vederli dal vivo. Niente nozioni da ornitologo, solo cose chiare e verificate.</p>
   <p class="chips">{"".join(f'<a href="/{c["slug"]}/">{c["name"]}</a>' for c in CATEGORIES)}</p>
 </section>
-{featured_html}<section class="wrap">
+{featured_html}<section class="wrap"><a class="sos" href="/aiuto-uccello-ferito/"><b>SOS</b><span><strong>Hai trovato un uccello ferito o un pulcino a terra?</strong><small>Cosa fare subito e chi chiamare in Italia</small></span><em>Leggi →</em></a></section>
+<section class="wrap">
   <h2 class="section-title">Da dove cominciare</h2>
   <p class="section-sub">Sei sezioni, sei guide complete. Ogni guida è il punto di partenza della sua categoria.</p>
   <div class="starts">{"".join(pillars)}</div>
