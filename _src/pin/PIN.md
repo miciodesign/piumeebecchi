@@ -17,6 +17,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Guida pratica al binocolo per famiglie: 8x32, 8x42 o 10x42, peso, occhiali, fasce di prezzo con modelli reali e come usarlo con i bambini senza annoiarli. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/birdwatching-famiglie/binocolo-birdwatching-bambini-famiglie/
 
+### direttiva-uccelli-ue-cose-e-perche-conta
+- **Immagine**: pin/direttiva-uccelli-ue-cose-e-perche-conta.png
+- **Titolo**: La Direttiva Uccelli dell'UE: cos'è e perché protegge gli uccelli migratori
+- **Descrizione**: La Direttiva Uccelli è la legge europea del 1979 che protegge tutti gli uccelli selvatici. Cosa dice, cosa sono le Zone di Protezione Speciale e Natura 2000, spiegato in modo semplice per genitori e insegnanti. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/birdwatching-famiglie/direttiva-uccelli-ue-cose-e-perche-conta/
+
 ### app-riconoscere-uccelli-canto
 - **Immagine**: pin/app-riconoscere-uccelli-canto.png
 - **Titolo**: Le app per riconoscere gli uccelli dal canto e dalla foto: Merlin, BirdNET e le altre, provate con i
@@ -340,6 +346,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: Lo struzzo: ricerca per la scuola primaria
 - **Descrizione**: Scheda sullo struzzo (Struthio camelus) per la scuola primaria: l'uccello più grande del mondo, perché non vola ma corre a 70 km/h, l'uovo gigante, il nido in comune, la bugia della testa sotto la sabbia, curiosità, glossario e domande per ripassare. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/struzzo/
+
+### scheda-stampabile-uccelli-banconote
+- **Immagine**: pin/scheda-stampabile-uccelli-banconote.png
+- **Titolo**: Scheda da stampare: gli uccelli delle banconote euro (esercizi per la scuola primaria)
+- **Descrizione**: Scheda didattica gratuita da stampare per 3ª, 4ª e 5ª: abbina taglio e uccello, vero o falso, completa le frasi e disegna il tuo uccello preferito. Con le soluzioni per l'insegnante. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/scheda-stampabile-uccelli-banconote/
 
 
 ## Bacheca: Uccelli in giardino e sul balcone
