@@ -379,3 +379,9 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: Mangiatoie, casette-nido e cibo: come far venire gli uccelli in giardino e sul balcone
 - **Descrizione**: Quando mettere la mangiatoia, quale scegliere, cosa dare e cosa evitare, dove appenderla e come montare una casetta-nido. Guida pratica per famiglie. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/giardino-balcone/guida-mangiatoia-uccelli-giardino-balcone/
+
+### quanto-sono-grandi-uccelli-giardino
+- **Immagine**: pin/quanto-sono-grandi-uccelli-giardino.png
+- **Titolo**: Quanto sono grandi gli uccelli del giardino: confronto delle misure
+- **Descrizione**: Merlo, tordo, storno, passera, pettirosso, cince, scricciolo e regolo: lunghezza, apertura alare e peso a confronto, con una scala disegnata e consigli per riconoscerli in giardino o alla mangiatoia. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/giardino-balcone/quanto-sono-grandi-uccelli-giardino/
