@@ -21,8 +21,8 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-12-21 · S · ricerche-scuola · `picchio-muraiolo` · Il picchio muraiolo: ricerca per la scuola primaria (Tichodroma muraria; sulla banconota da 5 euro; pareti rocciose; linkare uccelli-banconote-euro)
 - [x] 2026-12-21 · S · ricerche-scuola · `avocetta` · L'avocetta: ricerca per la scuola primaria (Recurvirostra avosetta; banconota da 100 euro; zone umide e saline; linkare uccelli-banconote-euro)
 - [x] S · ricerche-scuola · `sula-bassana` · La sula bassana: ricerca per la scuola primaria (Morus bassanus; banconota da 200 euro; uccello marino; linkare uccelli-banconote-euro)
-- [ ] 2026-12-27 · G · uccelli-in-casa · `canarino-canto-perche-non-canta` · Perché il canarino non canta (e come aiutarlo): muta, luce, stagione, alimentazione, quando serve il veterinario aviario (da Google Trends: canarino è il termine più cercato tra gli uccelli in casa); linkare canarino-cura-e-carattere
-- [ ] 2026-12-27 · G · uccelli-in-casa · `pappagallino-o-cocorita-e-lo-stesso-uccello` · Pappagallino o cocorita: è lo stesso uccello? (i nomi, le differenze con calopsite e inseparabili, quale scegliere); linkare canarino-cocorita-pappagallino-guida e cocorita-cosa-serve-prima-settimana
+- [x] 2026-12-28 · G · uccelli-in-casa · `canarino-canto-perche-non-canta` · Perché il canarino non canta (e come aiutarlo): muta, luce, stagione, alimentazione, quando serve il veterinario aviario (da Google Trends: canarino è il termine più cercato tra gli uccelli in casa); linkare canarino-cura-e-carattere
+- [x] 2026-12-28 · G · uccelli-in-casa · `pappagallino-o-cocorita-e-lo-stesso-uccello` · Pappagallino o cocorita: è lo stesso uccello? (i nomi, le differenze con calopsite e inseparabili, quale scegliere); linkare canarino-cocorita-pappagallino-guida e cocorita-cosa-serve-prima-settimana
 - [x] 2026-12-15 · S · ricerche-scuola · `uccelli-banconote-euro` · Gli uccelli sulle nuove banconote euro (news del 14 dic 2026)
 
 - [x] 2026-12-15 G · uccelli-in-casa · `inseparabili-guida-cura-e-carattere` · Gli inseparabili (Agapornis): carattere, coppia o singolo, gabbia, cibo, costi; specie allevata; niente consigli veterinari; linkare pilastro canarino-cocorita-pappagallino-guida
@@ -76,7 +76,7 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-12-14 · G · birdwatching-famiglie · `app-riconoscere-uccelli-canto` · Le app per riconoscere gli uccelli dal canto e dalla foto: Merlin, BirdNET e le altre, provate con i bambini
 
 ### Settimana 9
-- [ ] S · ricerche-scuola · `pulcinella-di-mare` · La pulcinella di mare: ricerca per la scuola primaria (Fratercula arctica; becco colorato; Nord Atlantico; nidi in tana)
+- [x] 2026-12-28 · S · ricerche-scuola · `pulcinella-di-mare` · La pulcinella di mare: ricerca per la scuola primaria (Fratercula arctica; becco colorato; Nord Atlantico; nidi in tana)
 - [ ] S · ricerche-scuola · `tordo-bottaccio` · Il tordo bottaccio: ricerca per la scuola primaria (Turdus philomelos; l'"incudine" per le chiocciole; canto ripetuto)
 
 ### Settimana 10

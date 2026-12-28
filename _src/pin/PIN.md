@@ -98,6 +98,18 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Descrizione**: Come vive una calopsite in casa: carattere e rumore, gabbia e volo, cosa mangia, quanto costa mantenerla davvero e quanto tempo richiede. Con la lista della spesa e le domande da farsi prima di scegliere. #uccelli #birdwatching #natura #bambini
 - **Link**: https://www.piumeebecchi.it/uccelli-in-casa/calopsite-cura-e-carattere/
 
+### pappagallino-o-cocorita-e-lo-stesso-uccello
+- **Immagine**: pin/pappagallino-o-cocorita-e-lo-stesso-uccello.png
+- **Titolo**: Pappagallino o cocorita: è lo stesso uccello? I nomi, le differenze con calopsite e inseparabili
+- **Descrizione**: Cocorita, pappagallino ondulato, parrocchetto ondulato, budgie: sono tutti nomi dello stesso uccello. Come si chiama davvero, come non confonderlo con calopsite, inseparabili e altri piccoli pappagalli, e quale scegliere per la tua casa. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/uccelli-in-casa/pappagallino-o-cocorita-e-lo-stesso-uccello/
+
+### canarino-canto-perche-non-canta
+- **Immagine**: pin/canarino-canto-perche-non-canta.png
+- **Titolo**: Perché il canarino non canta (e come aiutarlo): muta, luce, stagione, cibo
+- **Descrizione**: Le cause più comuni per cui un canarino non canta: è una femmina, è giovane, è in muta, ha poca luce o è stressato. Cosa puoi fare davvero in casa e quando invece serve il veterinario aviario. #uccelli #birdwatching #natura #bambini
+- **Link**: https://www.piumeebecchi.it/uccelli-in-casa/canarino-canto-perche-non-canta/
+
 ### uccelli-da-appartamento-quali-scegliere
 - **Immagine**: pin/uccelli-da-appartamento-quali-scegliere.png
 - **Titolo**: Quali uccelli si possono tenere in appartamento (e quali no): canarino, cocorita, diamante mandarino
@@ -328,6 +340,12 @@ Per ogni Pin: carica l'immagine `pin/<slug>.png`, incolla titolo, descrizione e 
 - **Titolo**: La migrazione degli uccelli: ricerca per la scuola primaria
 - **Descrizione**: Scheda sulla migrazione per la primaria: perché gli uccelli migrano, come si orientano con sole, stelle e campo magnetico, le rotte, rondine, cicogna e sterna artica, i pericoli e l'Italia come ponte verso l'Africa. #uccelli #bambini #scuolaprimaria #ricercascuola
 - **Link**: https://www.piumeebecchi.it/ricerche-scuola/migrazione-uccelli/
+
+### pulcinella-di-mare
+- **Immagine**: pin/pulcinella-di-mare.png
+- **Titolo**: La pulcinella di mare: ricerca per la scuola primaria
+- **Descrizione**: Scheda sulla pulcinella di mare (Fratercula arctica) per bambini di 3ª, 4ª e 5ª: il becco colorato, le scogliere del Nord Atlantico, la tana scavata nella terra, l'inverno in mare aperto, curiosità e domande di ripasso. #uccelli #bambini #scuolaprimaria #ricercascuola
+- **Link**: https://www.piumeebecchi.it/ricerche-scuola/pulcinella-di-mare/
 
 ### rondine
 - **Immagine**: pin/rondine.png
