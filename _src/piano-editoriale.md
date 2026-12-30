@@ -76,6 +76,7 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [x] 2026-12-14 · G · birdwatching-famiglie · `app-riconoscere-uccelli-canto` · Le app per riconoscere gli uccelli dal canto e dalla foto: Merlin, BirdNET e le altre, provate con i bambini
 
 ### Settimana 9
+- [ ] S · ricerche-scuola · `piccione` · Il piccione di città: ricerca per la scuola primaria (Columba livia; perché vive in città; discende dal piccione selvatico delle scogliere; sezione "giovane o adulto": occhio, cera, riflessi del collo; non curare da soli un piccione ferito: CRAS) — anticipato dalla lista "Poi" il 30 dic, con carosello Instagram 18-19 già pronto
 - [x] 2026-12-28 · S · ricerche-scuola · `pulcinella-di-mare` · La pulcinella di mare: ricerca per la scuola primaria (Fratercula arctica; becco colorato; Nord Atlantico; nidi in tana)
 - [ ] S · ricerche-scuola · `tordo-bottaccio` · Il tordo bottaccio: ricerca per la scuola primaria (Turdus philomelos; l'"incudine" per le chiocciole; canto ripetuto)
 
@@ -95,5 +96,5 @@ Ritmo: **3 articoli a settimana** (di norma 2 schede-ricerca + 1 guida), pubblic
 - [ ] G · birdwatching-famiglie · `binocolo-bambini-6-anni` · Binocolo per bambini di 6-10 anni: i 5 modelli che reggono davvero (e quelli giocattolo da evitare)
 
 ### Poi (da riordinare per stagione)
-- S: tortora, piccione (perché vive in città), merlo acquaiolo, martin pescatore, ghiandaia, poiana, gipeto (reintroduzione sulle Alpi), kiwi, albatro, pavone, oca, usignolo, passera scopaiola, storno (gli stormi), fagiano, pernice bianca, cicogna nera, nibbio, assiolo, pappagallo parrocchetto in città.
+- S: tortora, merlo acquaiolo, martin pescatore, ghiandaia, poiana, gipeto (reintroduzione sulle Alpi), kiwi, albatro, pavone, oca, usignolo, passera scopaiola, storno (gli stormi), fagiano, pernice bianca, cicogna nera, nibbio, assiolo, pappagallo parrocchetto in città.
 - G: come costruire una mangiatoia con i bambini (fai-da-te, bottiglia), come aiutare un uccellino caduto dal nido (cosa fare e cosa no: CRAS), uccelli e gatti sul balcone, taccuino del birdwatcher da stampare, i versi degli uccelli spiegati ai bambini, regali per bambini che amano gli uccelli (Natale), binocolo con zoom o fisso, libri sugli uccelli per la scuola dell'infanzia, uccelli e vetri: come evitare le collisioni.
