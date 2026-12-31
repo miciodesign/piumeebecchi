@@ -203,3 +203,4 @@ figure.hero.foto figcaption{font-size:.8rem;color:var(--muted);padding:8px 14px;
 .scala .barra i{display:block;height:100%;background:var(--verde);border-radius:999px}
 .scala .cm{font-size:.88rem;color:#4a574f;text-align:right;white-space:nowrap}
 @media(max-width:520px){.scala .riga{grid-template-columns:100px 1fr 56px}.scala .nome{font-size:.84rem}}
+.nav .nav-home{background:var(--verde-chiaro)}

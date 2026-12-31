@@ -48,7 +48,7 @@ def slugify(s):
 
 # ---------- template ----------
 def nav():
-    links = "".join(f'<a href="/{c["slug"]}/">{c["name"]}</a>' for c in CATEGORIES)
+    links = '<a class="nav-home" href="/">&#127968; Home</a>' + "".join(f'<a href="/{c["slug"]}/">{c["name"]}</a>' for c in CATEGORIES)
     form = '<form class="search" action="/cerca/" method="get" role="search"><input type="search" name="q" placeholder="Cerca…" aria-label="Cerca nel sito" autocomplete="off"><button type="submit" aria-label="Cerca">&#128269;</button></form>'
     return links + form
 
